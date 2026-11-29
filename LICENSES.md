@@ -255,9 +255,9 @@ David 听了 20 句试听（Kokoro 拼接、Qwen3 男中音、Qwen3 明亮男声
 
 ## 球员头像照片（Wikimedia Commons / Flickr / YouTube 视频截图）
 
-只用当赛季（或就是那项赛事）拍的照片，没有的版本用文字头像。裁剪、缩放成 160×160 的头像（assets/avatars/），由 scripts/avatars/prepare-avatars.mjs 按 data/avatars.json 的裁剪框生成。CC BY-SA 授权的照片，裁剪后的头像同样按 CC BY-SA 发布；CC BY 的按 CC BY 署名使用。
+优先用该场比赛的照片，其次用能核实年份的同年照片。其余年份和生涯合体版用游戏里的球员模型。裁剪、缩放成 160×160 的头像（assets/avatars/），由 scripts/avatars/prepare-avatars.mjs 按 data/avatars.json 的裁剪框生成。CC BY-SA 授权的照片，裁剪后的头像同样按 CC BY-SA 发布；CC BY 的按 CC BY 署名使用。
 
-YouTube 视频截图只取频道自己拍的画面（赛后混采区、新闻发布会、新闻现场），每段视频的缩略图都看过，里面没有转播画面；视频页标的是「Creative Commons Attribution license (reuse allowed)」，即 CC BY 3.0，按 CC BY 3.0 署名使用。链接带截图所在的秒数（按视频缩略图比对，误差在几秒以内）。拍摄日期取标题、简介或画面里写的日期，没写的用上传日（雅加达时间）。
+YouTube 截图取自发布者拍摄且在作品页标有 CC BY 的采访或比赛现场，作品链接带取帧时间。许可版本按各条来源记录。日期优先采用作品内容或比赛记录能确认的拍摄日；以视频发布日期记录的条目在清单中注明。
 
 | 照片 | 作者 | 授权 | 拍摄 | 用于版本 |
 |---|---|---|---|---|
@@ -267,7 +267,6 @@ YouTube 视频截图只取频道自己拍的画面（赛后混采区、新闻发
 | [Podium of the individual final of the badminton test event 2016 Rio.jpg](https://commons.wikimedia.org/wiki/File:Podium_of_the_individual_final_of_the_badminton_test_event_2016_Rio.jpg) | André Motta (rededoesporte.gov.br) | CC BY 3.0 | 2015 | lin-dan-15 |
 | [Lin Dan photp (Cropped).jpg](https://commons.wikimedia.org/wiki/File:Lin_Dan_photp_(Cropped).jpg) | Idontknowwhatisit | CC BY-SA 4.0 | 2017 | lin-dan-17 |
 | [Badminton-lee chong wei.jpg](https://commons.wikimedia.org/wiki/File:Badminton-lee_chong_wei.jpg) | Mayeres | CC BY-SA 3.0 | 2009 | lcw-09 |
-| [Lee Chong Wei2012.jpg](https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei2012.jpg) | Ian Patterson | CC BY 2.0 | 2012 | lcw-12 |
 | [Yonex IFB 2013 - Eightfinal - Lee Chong Wei — Ajay Jayaram 07.jpg](https://commons.wikimedia.org/wiki/File:Yonex_IFB_2013_-_Eightfinal_-_Lee_Chong_Wei_%E2%80%94_Ajay_Jayaram_07.jpg) | Pierre-Yves Beaudouin | CC BY-SA 4.0 | 2013 | lcw-13 |
 | [Lee Chong Wei Indonesia Open 2016.jpg](https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei_Indonesia_Open_2016.jpg) | Griff88 | CC BY-SA 4.0 | 2016 | lcw-16 |
 | [KevinCordon4.jpg](https://commons.wikimedia.org/wiki/File:KevinCordon4.jpg) | Moy180 | CC0 | 2011 | cordon-11 |
@@ -279,7 +278,6 @@ YouTube 视频截图只取频道自己拍的画面（赛后混采区、新闻发
 | [Badminton-wilson swiss open 2010-chen jin.jpg](https://commons.wikimedia.org/wiki/File:Badminton-wilson_swiss_open_2010-chen_jin.jpg) | Mayeres | CC BY-SA 3.0 | 2010 | chen-jin-10 |
 | [Kunlavut Vitidsarn Indonesia Masters 2025.jpg](https://commons.wikimedia.org/wiki/File:Kunlavut_Vitidsarn_Indonesia_Masters_2025.jpg) | Jurnal Bulutangkis | CC BY 3.0 | 2025 | kunlavut-25 |
 | [Badminton-lee hyun il cropped.jpg](https://commons.wikimedia.org/wiki/File:Badminton-lee_hyun_il_cropped.jpg) | Mayeres | CC BY-SA 3.0 | 2008 | lhi-08 |
-| [Chou Tien-Chen (TPE) 2018.jpg](https://commons.wikimedia.org/wiki/File:Chou_Tien-Chen_(TPE)_2018.jpg) | Chartlin | CC BY-SA 4.0 | 2018 | chou-18 |
 | [2019 Chinese Taipei Open 33.jpg](https://commons.wikimedia.org/wiki/File:2019_Chinese_Taipei_Open_33.jpg) | De-Shao Liu (Terry850324) | CC BY-SA 4.0 | 2019 | chou-19 |
 | [US Open Badminton 2011 2822.jpg](https://commons.wikimedia.org/wiki/File:US_Open_Badminton_2011_2822.jpg) | Sunny Wan from Union City | CC BY 2.0 | 2011 | sasaki-11 |
 | [Victor Lai - Indonesia Open 2026.jpg](https://commons.wikimedia.org/wiki/File:Victor_Lai_-_Indonesia_Open_2026.jpg) | Griff88 | CC BY-SA 4.0 | 2026 | victor-lai-26 |
@@ -294,20 +292,33 @@ YouTube 视频截图只取频道自己拍的画面（赛后混采区、新闻发
 | [Blitzers ceremony photo.jpg](https://commons.wikimedia.org/wiki/File:Blitzers_ceremony_photo.jpg) | SPOTV Media Pte Ltd | CC BY-SA 4.0 | 2024-11-03 | kunlavut-24 |
 | [2022 Taipei Open final round 03.jpg](https://commons.wikimedia.org/wiki/File:2022_Taipei_Open_final_round_03.jpg) | 總統府 / Office of the President, Taiwan (photo by Simon Liu) | CC BY 2.0 | 2022-07-24 | chou-22 |
 | [20260303 130743 Yonex All England Open Badminton Championships 2026.jpg](https://commons.wikimedia.org/wiki/File:20260303_130743_Yonex_All_England_Open_Badminton_Championships_2026.jpg) | Bearas | CC BY-SA 4.0 | 2026-03-03 | lakshya-26 |
-| [Christo Popov - Indonesia Open 2026.jpg](https://commons.wikimedia.org/wiki/File:Christo_Popov_-_Indonesia_Open_2026.jpg) | Griff88 | CC BY-SA 4.0 | 2026-06-04 | christo-26 |
 | [_DSC1903 (Flickr 6009281118)](https://www.flickr.com/photos/55460726@N03/6009281118) | sportsflair2000 (Flickr) | CC BY-SA 2.0 | 2011-07-31 | lcw-11 |
-| [YouTube: Komentar Kento Momota Usai Juarai Indonesia Open 2018](https://www.youtube.com/watch?v=YnijEOUP_XE&t=240s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2018-07-08 | momota-18 |
-| [YouTube: Ratusan Warga Bidara Cina Sambut Jonatan Christie](https://www.youtube.com/watch?v=i1w-Expjnu0&t=33s) | POSKOTA (YouTube: @POSKOTA_Network) | CC BY 3.0 | 2018-09-01 | jonatan-18 |
-| [YouTube: \[BIO2019\] Momota, Nagahara, Zheng Siwei, He Bingjao, Antonsen & Langdridge Jawab Pertanyaan Wartawan](https://www.youtube.com/watch?v=VvfzSeoViFU&t=1155s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2019-07-15 | antonsen-19 |
 | [YouTube: Komentar Pemain Nomor Satu Dunia Victor Axelsen Usai Kalahkan Vito Bag 2 (DIM, 8 Juni 2022)](https://www.youtube.com/watch?v=fgtfpUoiFFg&t=10s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2022-06-08 | axelsen-22 |
 | [YouTube: Prescon Viktor Axelsen (Babak Final Indonesia Open 2023)](https://www.youtube.com/watch?v=U_58IhDDC-Y&t=385s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2023-06-18 | axelsen-23 |
+| [YouTube: \[BIO2019\] Momota, Nagahara, Zheng Siwei, He Bingjao, Antonsen & Langdridge Jawab Pertanyaan Wartawan](https://www.youtube.com/watch?v=VvfzSeoViFU&t=1155s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2019-07-15 | antonsen-19 |
 | [YouTube: Wawancara Shi Yu Qi (Babak 32 Besar Indonesia Open 2023)](https://www.youtube.com/watch?v=Fi-ePKnIJvQ&t=94s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2023-06-13 | shi-yuqi-23 |
+| [YouTube: Wawancara Shi Yu Qi, Usai Menang Babak I Indonesia Open 2024](https://www.youtube.com/watch?v=zndgB0mREMo&t=20s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2024-06-05 | shi-yuqi-24 |
 | [YouTube: Wawancara Li Shi Feng (Babak 16 Besar Indonesia Open 2023)](https://www.youtube.com/watch?v=6wegEis48MQ&t=8s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2023-06-15 | lsf-23 |
 | [YouTube: Kodai Mengidolakan Taufik Hidayat. Wawancara Kodai (Babak 16 Besar Indonesia Open 2023)](https://www.youtube.com/watch?v=s36uINY01ug&t=36s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2023-06-15 | naraoka-23 |
-| [YouTube: Spesial Terima Kasih Buat Pak Jokowi. Wawancara Ginting (Semifinal Indonesia Open 2023)](https://www.youtube.com/watch?v=HL939xq5plI&t=80s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2023-06-17 | ginting-23 |
-| [YouTube: Wawancara Shi Yu Qi, Usai Menang Babak I Indonesia Open 2024](https://www.youtube.com/watch?v=zndgB0mREMo&t=20s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2024-06-05 | shi-yuqi-24 |
-| [YouTube: Wawancara Jonatan Christie Usai Tumbang Babak I Indonesia Open 2024](https://www.youtube.com/watch?v=exCm6ZI20U0&t=116s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2024-06-05 | jonatan-24 |
+| [YouTube: Komentar Kento Momota Usai Juarai Indonesia Open 2018](https://www.youtube.com/watch?v=YnijEOUP_XE&t=240s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2018-07-08 | momota-18 |
 | [YouTube: Wawancara Jonatan Christie Usai Pastikan Lolos ke Perempat Final Indonesia Masters 2025](https://www.youtube.com/watch?v=3Btm7ASWxA4&t=90s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2025-01-23 | jonatan-25 |
+| [YouTube: Wawancara Jonatan Christie Usai Tumbang Babak I Indonesia Open 2024](https://www.youtube.com/watch?v=exCm6ZI20U0&t=116s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2024-06-05 | jonatan-24 |
+| [YouTube: Ratusan Warga Bidara Cina Sambut Jonatan Christie](https://www.youtube.com/watch?v=i1w-Expjnu0&t=33s) | POSKOTA (YouTube: @POSKOTA_Network) | CC BY 3.0 | 2018-09-01 | jonatan-18 |
+| [YouTube: Spesial Terima Kasih Buat Pak Jokowi. Wawancara Ginting (Semifinal Indonesia Open 2023)](https://www.youtube.com/watch?v=HL939xq5plI&t=80s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2023-06-17 | ginting-23 |
+| [Christo Popov - Indonesia Open 2026.jpg](https://commons.wikimedia.org/wiki/File:Christo_Popov_-_Indonesia_Open_2026.jpg) | Griff88 | CC BY-SA 4.0 | 2026-06-04 | christo-26 |
+| [Chen Long in Olympics Games 2012.jpg](https://commons.wikimedia.org/wiki/File:Chen_Long_in_Olympics_Games_2012.jpg) | Ian Patterson | CC BY 2.0 | 2012-08-03 | chen-long-12 |
+| [Lee Chong Wei Prepares To Smash.jpg](https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei_Prepares_To_Smash.jpg) | Antony Stanley | CC BY-SA 2.0 | 2012-08-05 | lcw-12 |
+| [Heo Kwang-hee (cropped).jpg](https://commons.wikimedia.org/wiki/File:Heo_Kwang-hee_(cropped).jpg) | 臺北市政府體育局 | 署名许可（允许裁剪及商业使用） | 2019-09-09 | heo-19 |
+| [Chou Tien-Chen - 2018 Asian Games.jpg](https://commons.wikimedia.org/wiki/File:Chou_Tien-Chen_-_2018_Asian_Games.jpg) | 教育部體育署 | 署名许可（允许裁剪及商业使用） | 2018-08-29 | chou-18 |
+| [Lee Chong Wei (MAS) 2017.jpg](https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei_(MAS)_2017.jpg) | WIL | CC BY 2.0 | 2017-08-29 | lcw-17 |
+| [YouTube: Chong Wei: I need to listen to my doctors](https://www.youtube.com/watch?v=cluwHXHDEkA&t=42s) | KiniTV | CC BY 3.0 | 2018-11-08 | lcw-18 |
+| [YouTube: 丹麦奥运冠军安赛龙：用中文和女儿说话](https://www.youtube.com/watch?v=HQz1Rw08ucE&t=132s) | 中国新闻社 | CC BY 3.0 | 2021-08-19 | axelsen-21 |
+| [20260303 123008 Yonex All England Open Badminton Championships 2026.jpg](https://commons.wikimedia.org/wiki/File:20260303_123008_Yonex_All_England_Open_Badminton_Championships_2026.jpg) | Bearas | CC BY-SA 4.0 | 2026-03-03 | shi-yuqi-26 |
+| [YouTube: Hampir Saja Menang dari Victor Axelsen di Semifinal Indonesia Open, Ini Kata Lee Zii Jia.](https://www.youtube.com/watch?v=0Xp0aPjYONQ&t=25s) | Jurnal Bulutangkis | CC BY（YouTube） | 2022-06-18 | lzj-22 |
+| [YouTube: Lakshya Sen brings Almora's special Bal Mithai for PM Modi](https://www.youtube.com/watch?v=y_lmKb2A3c8&t=9s) | Narendra Modi | CC BY（YouTube） | 2022-05-22 | lakshya-22 |
+| [YouTube: LIVE: PM Modi meets Paris Olympics contingent](https://www.youtube.com/watch?v=IqsxF5gARLo&t=264s) | Narendra Modi | CC BY（YouTube） | 2024-08-15 | lakshya-24 |
+| [XIX Commonwealth Games-2010 Delhi Winners of (Mixed Team Badminton), Malaysia (Gold), India (Silver) and England (Bronze), during the medal presentation ceremony, at Siri Fort Complex, in New Delhi on October 08, 2010.jpg](https://commons.wikimedia.org/wiki/File:XIX_Commonwealth_Games-2010_Delhi_Winners_of_(Mixed_Team_Badminton),_Malaysia_(Gold),_India_(Silver)_and_England_(Bronze),_during_the_medal_presentation_ceremony,_at_Siri_Fort_Complex,_in_New_Delhi_on_October_08,_2010.jpg) | Ministry of Youth Affairs and Sports | GODL-India | 2010-10-08 | lcw-10 |
+| [YouTube: (AJC2024) Momen Kekalahan Ubed atas Hu Zhe An di QF](https://www.youtube.com/watch?v=JWhvS9yZ9d4&t=7.5s) | Jurnal Bulutangkis | CC BY（YouTube） | 2024-07-06 | hza-24 |
 
 ## 球衣花纹（assets/kitpatterns/）
 
