@@ -83,6 +83,51 @@
 椅子（司线员的椅子、主裁判的高椅、场地号牌子）是 `src/render/officials.ts` 里程序生成的。
 姿势和制服颜色参考的转播画面（主仓库 `.cache/officials-ref-2026-11-19/`，丹麦公开赛 2015、伦敦 2012、全英 2024 各一帧的裁剪）只用来看裁判怎么坐、穿什么，不入库、不进包。
 
+## 道具：Tripo 生成的椅子和场边小件（`assets/props/`，2026-11-22，默认开）
+
+主裁判高椅、司线员椅子、球员装备筐、球筒箱、毛巾箱，AI 生成：Tripo3D API（tripo3d.ai，David 的付费 API 账号，H3.1 文生 3D），任务号和处理命令在 `assets/props/README.md`。
+输入只有文字提示词，没有用别人的图片或模型。Tripo 的说法是付费用户的生成结果归用户、可以商用；API 生成结果的商用条款原文（https://www.tripo3d.ai/terms）2026-11-22 打不开，待确认，公开版用之前再核一次。
+
+## 球员全身（Tripo，`assets/chars/`，2026-11-22 起）
+
+按版本由 Tripo（tripo3d.ai，David 的会员账号）从照片生成，再贴到游戏骨架上（`assets/chars/README.md`）。贴图是从下面的照片生成的，按照片的许可证标注：
+
+- lin-dan-12（2012 伦敦奥运会。身体：Tripo 图片工具（GPT Image 2.5）按下面三张照片合成 T 字全身图再生成 3D；头：OpenAI 图像生成（经 Codex，David 的 ChatGPT 账号）按从下面照片裁出的脸部特写合成正面头肩照，再由 Tripo 生成 3D；有改动）：
+  - Ian Patterson，「Lin Dan 9019.jpg」「Lin Dan 9020.jpg」「Lin Dan 9021.jpg」「Lin Dan 9023.jpg」「Lin Dan 9055.jpg」「Lin Dan 9056.jpg」，2012 年 8 月 1 日，CC BY 2.0，https://commons.wikimedia.org/wiki/Category:Lin_Dan
+  - Antony Stanley，「Point Won (7758865282).jpg」，2012 年 8 月 5 日，CC BY-SA 2.0，https://commons.wikimedia.org/wiki/File:Point_Won_(7758865282).jpg
+  - 因为用了 CC BY-SA 的照片，`assets/chars/lin-dan-12-*.glb` 的贴图按 CC BY-SA 2.0 发布（署名同上）。
+- lin-dan-08（第一巅峰 2006–09 共用，北京奥运球衣。身体、头都是 OpenAI 图像生成（经 Codex，David 的 ChatGPT 账号）按从下面照片裁出的脸部特写合成 T 字全身图、正面头肩照，再由 Tripo 生成 3D；有改动）：
+  - Tksteven，「Lin Dan.jpg」，2008 年 8 月 30 日，CC BY-SA 2.5，https://commons.wikimedia.org/wiki/File:Lin_Dan.jpg
+  - Joey-Joaa（Flickr），2009 年，CC BY 2.0，https://www.flickr.com/photos/46828882@N02/4301166648
+  - Nardisoero，「Lin Dan (CHN).jpg」，2010 年 8 月 25 日，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Lin_Dan_(CHN).jpg
+  - 只当参考、不进贴图：世界羽联网站 2008 北京奥运会照片（没有授权，看球衣样式和侧脸；David 2026-11-23 定：没有免费照片的时期，新闻照片只给 Codex 当参考）。球衣上没有品牌标志。
+  - 因为用了 CC BY-SA 的照片，`assets/chars/lin-dan-08-*.glb` 的贴图按 CC BY-SA 4.0 发布（署名同上）。
+- lin-dan-06、lin-dan-09（第一巅峰，头和 lin-dan-08 同一个；身体按当年比赛球衣另外生成，做法同上）：脸部特写同 lin-dan-08 的三张免费照片；看球衣用的当年比赛照片（Flickr 2006 马尼拉表演赛 CC BY-NC-ND、Flickr 2009 海得拉巴世锦赛 版权保留）只当参考、不进贴图。贴图按 CC BY-SA 4.0 发布（署名同 lin-dan-08）。
+- lin-dan-13、lin-dan-14（第二巅峰，头和 lin-dan-12 同一个；身体按当年比赛球衣另外生成）：脸部特写同 lin-dan-12 的照片；看球衣用的当年比赛照片（Badzine 2013 广州世锦赛、AFP 2014 仁川亚运会，都没有授权）只当参考、不进贴图。贴图按 CC BY-SA 2.0 发布（署名同 lin-dan-12）。
+- lin-dan-15 到 lin-dan-18（后期，共用一个头，身体按当年比赛球衣另外生成；OpenAI 图像生成（经 Codex）合成头肩照和 T 字全身图，再由 Tripo 生成 3D）：
+  - Idontknowwhatisit，「Lin Dan photp.jpg」，2017 年 8 月 24 日（格拉斯哥世锦赛），CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Lin_Dan_photp.jpg （脸部特写）
+  - Griff88，「TOTAL BWF World Champs 2015 Day 2 Lin Dan.jpg」，2015 年 8 月 11 日，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:TOTAL_BWF_World_Champs_2015_Day_2_Lin_Dan.jpg （2015 球衣）
+  - 只当参考、不进贴图：Flickr 2016 德国公开赛（版权保留）、世界羽联 2017 马来西亚公开赛、CGTN 2017 世锦赛、国际奥委会 2016 里约、CGTN 2018 全英赛（看脸型和球衣）。
+  - 贴图按 CC BY-SA 4.0 发布（署名同上）。
+
+- lcw-12（李宗伟，2012 伦敦奥运会决赛球衣。头、身体都是 OpenAI 图像生成（经 Codex）按下面照片裁出的脸部特写和决赛照片合成头肩照、T 字全身图，再由 Tripo 生成 3D；有改动）：
+  - Ian Patterson，「Lee Chong Wei.jpg」「Lee Chong Wei2012.jpg」，2012 年 8 月 3 日，CC BY 2.0，https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei.jpg 、https://commons.wikimedia.org/wiki/File:Lee_Chong_Wei2012.jpg
+  - Antony Stanley，「Lee Chong Wei in the 2012 Summer Olympics (3to4 portrait).jpg」「Missed! (7758857690).jpg」「Final Game (7758843574).jpg」「Plenty Of Air (7758869078).jpg」，2012 年 8 月 5 日，CC BY-SA 2.0，https://commons.wikimedia.org/wiki/File:Final_Game_(7758843574).jpg 等
+  - Pierre-Yves Beaudouin，「Yonex IFB 2013 - Eightfinal - Lee Chong Wei — Ajay Jayaram 06/07.jpg」，2013 年 10 月 24 日，CC BY-SA 4.0
+  - 贴图按 CC BY-SA 4.0 发布（署名同上）。
+- 第一批球星（2026-11-23；头、身体都是 OpenAI 图像生成（经 Codex）按从下面照片裁出的脸部特写和比赛照片合成头肩照、T 字全身图，再由 Tripo 生成 3D；有改动）。标「只当参考」的是新闻照片，只给 Codex 看长相或球衣，不进贴图，也不随游戏发布：
+  - chen-long-12（谌龙，伦敦奥运半决赛）：Ian Patterson，「Chen Long in Olympics Games 2012.jpg」「Chen Long2012.jpg」及 Flickr 7706500722，2012 年 8 月 3 日，CC BY 2.0，https://commons.wikimedia.org/wiki/File:Chen_Long2012.jpg 、https://www.flickr.com/photos/ianpatterson99/7706500722
+  - momota-19（桃田贤斗，巴塞尔世锦赛决赛）：Nardisoero，「Kento Momota (JPN).jpg」，2019 年 3 月 3 日，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Kento_Momota_(JPN).jpg ；Jurnal Bulutangkis，2018 印尼公开赛冠军发布会视频截图，CC BY 3.0（YouTube 的 CC 署名许可），https://www.youtube.com/watch?v=YnijEOUP_XE 。只当参考：BWF 世锦赛新闻照片（Finals_Momota2.jpg）
+  - taufik-10（陶菲克，2010 巴黎世锦赛决赛）：Tsutomu Takasu，「Flickr - tpower1978 - Yonex Open.jpg」，2009 年 9 月 26 日，CC BY 2.0，https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_Yonex_Open.jpg ；Mayeres，「Badminton-taufik hidayat.jpg」，2009 年 3 月 13 日，CC BY-SA 3.0，https://commons.wikimedia.org/wiki/File:Badminton-taufik_hidayat.jpg 。只当参考：Flickr 上 yonex.com、Robert Halim 的照片（保留所有权利）
+  - axelsen-22（安赛龙，东京世锦赛决赛）：Jurnal Bulutangkis，2022 印尼公开赛半决赛采访视频截图，CC BY 3.0（YouTube 的 CC 署名许可），https://www.youtube.com/watch?v=vaCWxvRtg2U 。只当参考：AFP（经 The Star）、Badminton Photo（经 The Vibes）的世锦赛新闻照片（只用来看球衣和长相）
+  - shi-yuqi-24（石宇奇）、kunlavut-23（昆拉武特）、antonsen-24（安东森）（2026-11-27。头、身体都是 OpenAI 图像生成（经 Codex，David 的 ChatGPT 账号）按下面视频截图裁出的脸部特写合成头肩照、纯白球衣 A 字全身图，再由 Tripo 生成 3D；球衣颜色在游戏里按年份画上去，没有用比赛照片；有改动）：
+    - 石宇奇：Jurnal Bulutangkis，2024 印尼公开赛首轮采访视频截图，CC BY 3.0（YouTube 的 CC 署名许可），https://www.youtube.com/watch?v=zndgB0mREMo
+    - 昆拉武特：Jurnal Bulutangkis，2024 印尼大师赛采访视频截图，CC BY 3.0，https://www.youtube.com/watch?v=le9sdvNvDxk
+    - 安东森：Jurnal Bulutangkis，2024 印尼大师赛、2024 印尼公开赛采访视频截图，CC BY 3.0，https://www.youtube.com/watch?v=J6HWNDPb2wE 、https://www.youtube.com/watch?v=R8phxBWsN1o
+  - 用了 CC BY-SA 照片的（momota-19、taufik-10）贴图按 CC BY-SA 4.0 发布，其余（含石宇奇、昆拉武特、安东森）按 CC BY 4.0；署名同上。
+
+David 2026-11-22 定：公开版也用照片生成的贴图（以前 `tools/face/README.md` 定的「游戏里没有照片生成的贴图」作废）。
+
 ## 画质用的贴图和环境（2026-10-18）
 
 场地胶垫颗粒和法线、地板光斑、球网、广告板、记分牌、观众、司线员、裁判椅、环境贴图（球馆内景，`src/render/envmap.ts`）全部是代码里程序生成的，没有下载、没有新增素材文件，没有新的授权要求。广告板上的赞助商名字（VELOCITY、AIRSTRIKE、FEATHERLITE、ARENA CITY、SMASH+）都是虚构的。检查过 MPFB 资源包（makehuman_system_assets、shirts01、pants01，上面「角色模型」一节列的同一批，CC0）里的 Polo 衫织物贴图（`Polo_Base_Color.png`、`Polo_Normal_OpenGL.png`、`Polo_Roughness.png`，CC0）：角色模型没有 UV，用不上，所以没有打进包。
@@ -263,3 +308,8 @@ YouTube 视频截图只取频道自己拍的画面（赛后混采区、新闻发
 | [YouTube: Wawancara Shi Yu Qi, Usai Menang Babak I Indonesia Open 2024](https://www.youtube.com/watch?v=zndgB0mREMo&t=20s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2024-06-05 | shi-yuqi-24 |
 | [YouTube: Wawancara Jonatan Christie Usai Tumbang Babak I Indonesia Open 2024](https://www.youtube.com/watch?v=exCm6ZI20U0&t=116s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2024-06-05 | jonatan-24 |
 | [YouTube: Wawancara Jonatan Christie Usai Pastikan Lolos ke Perempat Final Indonesia Masters 2025](https://www.youtube.com/watch?v=3Btm7ASWxA4&t=90s) | Jurnal Bulutangkis (YouTube: @JurnalBulutangkis) | CC BY 3.0 | 2025-01-23 | jonatan-25 |
+
+## 球衣花纹（assets/kitpatterns/）
+
+- axelsen-23-camo.webp：AI 生成：OpenAI 图像生成（经 Codex，David 的 ChatGPT 账号），2026-11-26，提示词「可无缝平铺的运动服迷彩印花，两种钢蓝灰色块在近白底上，平面图形、没有字和标志」；颜色按 data/kits.json 安赛龙 23，没有照片参考。缩到 512 见方。
+- axelsen-22-camo、lin-dan-18-leaf、chen-long-12-flame、lin-dan-06-stripes、lin-dan-16-cloud、lin-dan-17-stripes.webp：AI 生成：OpenAI 图像生成（经 Codex，David 的 ChatGPT 账号），2026-11-27，以各自原来 Tripo 模型那件球衣的 A 字图（AI 生成）为参考，提示词「只画这件球衣上的印花，做成可无缝平铺的平面花纹，没有字、标志、国旗」。缩到 512 见方。
