@@ -255,6 +255,18 @@ David 听了 20 句试听（Kokoro 拼接、Qwen3 男中音、Qwen3 明亮男声
 
 此前（2026-10-18 之前）用的是 [Kokoro-82M-v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh)（Apache 2.0）男声 zm_096（`scripts/audio/gen-commentary.py`），选型对比（MeloTTS-Chinese 只有一个女声、音高起伏约 1.2 个半音、Whisper 识别有约两成的字听错；Kokoro v1.1-zh 的 45 个男声起伏在 2.3–6.1 之间）见 git 历史。裁判报分仍然是 Kokoro 的英式男声（上一节）。
 
+## 背景音乐（`assets/music/`，2026-12-14）
+
+选人页、结果页、精彩集锦 / 瞬间回看放（比赛进行中不放；`?bgm=0` 关）。文件不嵌进网页，和网页一起发布在旁边的 `assets/music/`，按需下载。三首都是 Kevin MacLeod（[incompetech.com](https://incompetech.com/)），许可 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（[法律全文](https://creativecommons.org/licenses/by/4.0/legalcode.en)，作者说明见 [Incompetech FAQ](https://incompetech.com/music/royalty-free/faq.html)），要署名，允许改编（截取、调音量）和商用、嵌进游戏再分发。文件是作者网站的原 mp3 截取段，响度归一以后重新编码（`scripts/audio/music/prepare-music.mjs`），每个文件的截取段落、原文件地址在 `assets/music/provenance.json`。
+
+署名（游戏内「音乐」署名和这里同文）：
+
+- 选人页 `select.mp3`：Nonstop — Kevin MacLeod (incompetech.com)，Licensed under Creative Commons: By Attribution 4.0 License，http://creativecommons.org/licenses/by/4.0/ 。截取前 90 秒。
+- 结果页 `result.mp3`：Heroic Age — Kevin MacLeod (incompetech.com)，Licensed under Creative Commons: By Attribution 4.0 License，http://creativecommons.org/licenses/by/4.0/ 。整首。
+- 精彩集锦 `reel.mp3`：Newer Wave — Kevin MacLeod (incompetech.com)，Licensed under Creative Commons: By Attribution 4.0 License，http://creativecommons.org/licenses/by/4.0/ 。截取前 120 秒。
+
+宣发视频（GameStudio `projects/badminton/宣发/2026-12-14/v3/`）用的是 Movement Proposition — Kevin MacLeod (incompetech.com)，同一许可，没有打进游戏。
+
 ## 球员头像照片（Wikimedia Commons / Flickr / YouTube 视频截图）
 
 优先用该场比赛的照片，其次用能核实年份的同年照片。其余年份和生涯合体版用游戏里的球员模型。裁剪、缩放成 160×160 的头像（assets/avatars/），由 scripts/avatars/prepare-avatars.mjs 按 data/avatars.json 的裁剪框生成。CC BY-SA 授权的照片，裁剪后的头像同样按 CC BY-SA 发布；CC BY 的按 CC BY 署名使用。
